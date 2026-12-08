@@ -235,7 +235,7 @@ export function Contact() {
         }),
       })
       const data = await res.json().catch(() => null)
-      if (!res.ok || !data?.success) {
+      if (!res.ok || !data?.ok) {
         throw new Error(data?.error || 'Could not send message')
       }
       setSubmitted(true)
