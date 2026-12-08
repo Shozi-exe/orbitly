@@ -2,6 +2,11 @@
   publish = "dist"
   command = "npm run build"
 
+# GMAIL_USER is the agency's public contact email (shown on the site), not a secret.
+# GMAIL_APP_PASSWORD remains covered by secrets scanning.
+[build.environment]
+  SECRETS_SCAN_OMIT_KEYS = "GMAIL_USER"
+
 [functions]
   directory = "netlify/functions"
 
