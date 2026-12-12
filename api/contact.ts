@@ -49,7 +49,6 @@ export async function sendContactEmail(payload: ContactPayload): Promise<{ ok: b
     })
 
     // 2. Send confirmation auto-responder to the user's email
-    // Both plain text and HTML are provided for maximum deliverability
     const plainText = `Thanks for reaching out, ${name.split(' ')[0]}! We've received your message and will get back to you soon. Reply to this email if you need anything else. - orbitly`
 
     const html = `
@@ -74,7 +73,6 @@ export async function sendContactEmail(payload: ContactPayload): Promise<{ ok: b
       subject: "We received your message — orbitly",
       text: plainText,
       html,
-      // Improve deliverability: unsubscribe link and feedback loop header
       headers: { 'List-Unsubscribe': '<mailto:unsubscribe@orbitly.com>', 'Feedback-Loop': 'opt-in' },
     })
 
@@ -82,4 +80,13 @@ export async function sendContactEmail(payload: ContactPayload): Promise<{ ok: b
   } catch (err) {
     return { ok: false, error: err instanceof Error ? err.message : 'Unknown error' }
   }
+}
+
+export default async (req: any, res: any) => {
+  if (req.method !== 'POST') {
+    return res.status(405).json({ ok: false, error: 'Method not allowed' })
+  }
+  const payload = typeof req.body === 'string' ? JSON.parse(req.body) : req.body
+  const result = await sendContactEmail(payload)
+  return res.status(result.ok ? 200 : 400).json(result)
 }

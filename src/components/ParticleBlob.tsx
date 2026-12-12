@@ -149,6 +149,7 @@ export function ParticleBlob() {
       if (c) c.scale(dpr2, dpr2)
       const r = getBaseR(width, height)
       for (const p of points) p.baseR = r
+      rectDirty = true
     }
 
     const releaseHold = () => {
@@ -164,11 +165,26 @@ export function ParticleBlob() {
       state.holding = false
     }
 
-    const onMove = (e: PointerEvent) => {
+    // Cache canvas geometry; refreshed only on resize / scroll return to top.
+    // Calling getBoundingClientRect() on every pointermove forces a sync
+    // reflow when the scroll-driven GSAP transforms have dirtied layout —
+    // the #1 "forced reflow" offender for this page.
+    let cachedRectLeft = 0
+    let cachedRectTop = 0
+    let rectDirty = true
+    const refreshRect = () => {
       const rect = canvas.getBoundingClientRect()
-      const nx = e.clientX - rect.left
-      const ny = e.clientY - rect.top
-      const insideHero = ny >= 0 && ny <= rect.height && nx >= 0 && nx <= rect.width
+      cachedRectLeft = rect.left
+      cachedRectTop = rect.top
+      rectDirty = false
+    }
+    refreshRect()
+
+    const onMove = (e: PointerEvent) => {
+      if (rectDirty) refreshRect()
+      const nx = e.clientX - cachedRectLeft
+      const ny = e.clientY - cachedRectTop
+      const insideHero = ny >= 0 && ny <= height && nx >= 0 && nx <= width
       if (!insideHero) {
         mouse.active = false
         releaseHold()
@@ -183,10 +199,10 @@ export function ParticleBlob() {
     }
 
     const onDown = (e: PointerEvent) => {
-      const rect = canvas.getBoundingClientRect()
-      const nx = e.clientX - rect.left
-      const ny = e.clientY - rect.top
-      const insideHero = ny >= 0 && ny <= rect.height && nx >= 0 && nx <= rect.width
+      if (rectDirty) refreshRect()
+      const nx = e.clientX - cachedRectLeft
+      const ny = e.clientY - cachedRectTop
+      const insideHero = ny >= 0 && ny <= height && nx >= 0 && nx <= width
       if (!insideHero) return
       if (e.pointerType === 'touch') {
         mouse.tx = nx
@@ -223,14 +239,14 @@ export function ParticleBlob() {
       }
     }
 
-    window.addEventListener('resize', onResize)
-    window.addEventListener('pointermove', onMove)
-    window.addEventListener('pointerdown', onDown)
-    window.addEventListener('pointerup', onUp)
-    window.addEventListener('pointercancel', onUp)
-    window.addEventListener('pointerleave', onLeave)
-    window.addEventListener('blur', onLeave)
-    document.documentElement.addEventListener('mouseleave', onLeave)
+    window.addEventListener('resize', onResize, { passive: true })
+    window.addEventListener('pointermove', onMove, { passive: true })
+    window.addEventListener('pointerdown', onDown, { passive: true })
+    window.addEventListener('pointerup', onUp, { passive: true })
+    window.addEventListener('pointercancel', onUp, { passive: true })
+    window.addEventListener('pointerleave', onLeave, { passive: true })
+    window.addEventListener('blur', onLeave, { passive: true })
+    document.documentElement.addEventListener('mouseleave', onLeave, { passive: true })
 
     const render = () => {
       time += 0.008

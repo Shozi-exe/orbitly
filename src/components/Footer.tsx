@@ -550,6 +550,7 @@ export function Footer() {
     <footer className="bg-[var(--bg)] overflow-hidden transition-colors duration-300">
       <div
         ref={wrapRef}
+        role="img"
         aria-label={AGENCY.fullName}
         className={`relative w-full h-[180px] sm:h-[220px] md:h-[260px] select-none touch-none ${
           hovering ? 'cursor-none' : 'cursor-crosshair'

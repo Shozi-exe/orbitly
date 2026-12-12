@@ -176,7 +176,8 @@ function ThemeToggle({ btnRef }: ThemeToggleProps) {
       {/* Full-screen animated blob overlay */}
       <svg
         ref={svgRef}
-        aria-hidden
+        aria-hidden="true"
+        focusable="false"
         style={{
           display: 'none',
           position: 'fixed',
@@ -201,7 +202,7 @@ function ThemeToggle({ btnRef }: ThemeToggleProps) {
       >
         {/* ── Sun ── */}
         <svg
-          viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden
+          viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"
           style={{
             position: 'absolute', width: 20, height: 20,
             opacity: isDark ? 0 : 1,
@@ -223,7 +224,7 @@ function ThemeToggle({ btnRef }: ThemeToggleProps) {
 
         {/* ── Moon – pure masked crescent, no stars ── */}
         <svg
-          viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden
+          viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"
           style={{
             position: 'absolute', width: 20, height: 20,
             opacity: isDark ? 1 : 0,
@@ -287,6 +288,8 @@ export function Navbar() {
 
     if (open) {
       document.body.style.overflow = 'hidden'
+      overlay.inert = false
+      overlay.removeAttribute('aria-hidden')
       gsap.timeline()
         .set(overlay, { display: 'flex' })
         .fromTo(overlay, { opacity: 0 }, { opacity: 1, duration: 0.38, ease: 'power2.out' })
@@ -297,6 +300,8 @@ export function Navbar() {
         )
     } else {
       document.body.style.overflow = ''
+      overlay.inert = true
+      overlay.setAttribute('aria-hidden', 'true')
       gsap.to(overlay, {
         opacity: 0, duration: 0.3, ease: 'power2.inOut',
         onComplete: () => gsap.set(overlay, { display: 'none' }),
@@ -353,6 +358,8 @@ export function Navbar() {
             <ThemeToggle btnRef={toggleRef} />
             <button type="button" onClick={() => setOpen((p) => !p)}
               aria-label={open ? 'Close menu' : 'Open menu'}
+              aria-expanded={open}
+              aria-controls="site-nav-overlay"
               className="group flex items-center cursor-pointer">
               <span className="relative w-6 h-[13px] flex flex-col justify-between">
                 <span className="menu-bar-wrap block w-full">
@@ -372,7 +379,7 @@ export function Navbar() {
       </header>
 
       {/* Nav overlay */}
-      <div ref={overlayRef} style={{ display: 'none', opacity: 0 }}
+      <div id="site-nav-overlay" ref={overlayRef} style={{ display: 'none', opacity: 0 }} inert aria-hidden="true"
         className="fixed inset-0 w-screen h-screen z-40 bg-[var(--bg-elevated)] flex-col items-center justify-center px-6 md:px-12 pt-24 md:pt-28 pb-12 transition-colors duration-300">
         <div className="max-w-7xl w-full mx-auto flex flex-col h-full justify-center">
           <nav className="w-full flex flex-col">

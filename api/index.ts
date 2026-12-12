@@ -28,10 +28,10 @@ export default function contactApiPlugin(): Plugin {
             res.setHeader('Content-Type', 'application/json')
             if (result.ok) {
               res.statusCode = 200
-              res.end(JSON.stringify({ success: true }))
+              res.end(JSON.stringify({ ok: true }))
             } else {
               res.statusCode = 400
-              res.end(JSON.stringify({ success: false, error: result.error }))
+              res.end(JSON.stringify({ ok: false, error: result.error }))
             }
           } catch {
             res.statusCode = 400
