@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://orbitly.netlify.app/sitemap.xml
+Sitemap: https://orbitlyofcl.netlify.app/sitemap.xml
