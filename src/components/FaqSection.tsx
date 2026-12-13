@@ -1,8 +1,6 @@
-import { useState } from 'react';
+import { ChevronDown } from 'lucide-react'
 
 export function FaqSection() {
-  const [expandedKey, setExpandedKey] = useState<string | null>(null);
-
   const faqs = [
     {
       q: 'What services does orbitly offer?',
@@ -24,7 +22,7 @@ export function FaqSection() {
       q: 'How can I contact orbitly?',
       a: 'You can reach orbitly at orbitlyofcl@gmail.com or on Instagram at @orbitly.pro. Fill out the contact form on this site to start a project.',
     },
-  ];
+  ]
 
   return (
     <section id="faq" className="cv-auto relative bg-[var(--bg)] py-24 md:py-32 transition-colors duration-300">
@@ -44,21 +42,24 @@ export function FaqSection() {
 
         <div className="grid md:grid-cols-2 gap-x-12 gap-y-10">
           {faqs.map((faq) => (
-            <article key={faq.q} className="flex flex-col gap-2">
+            <article key={faq.q} className="group flex flex-col gap-2">
               <button
                 type="button"
-                onClick={() => setExpandedKey(expandedKey === faq.q ? null : faq.q)}
-                className="flex flex-col items-start w-full"
+                className="flex items-center gap-3 w-full text-left cursor-pointer"
               >
-                <h3 className="font-nav font-semibold text-lg text-[var(--fg)]">
+                <h3 className="font-nav font-semibold text-lg text-[var(--fg)] flex-1">
                   {faq.q}
                 </h3>
-                {expandedKey === faq.q && (
-                  <p className="text-[var(--fg-muted)] leading-relaxed">
-                    {faq.a}
-                  </p>
-                )}
+                <ChevronDown
+                  aria-hidden="true"
+                  className="w-5 h-5 shrink-0 text-[#FF6B35] transition-transform duration-300 group-hover:-translate-y-0.5"
+                />
               </button>
+              <div className="overflow-hidden max-h-0 opacity-0 transition-all duration-500 ease-out group-hover:max-h-96 group-hover:opacity-100">
+                <p className="text-[var(--fg-muted)] leading-relaxed pt-1">
+                  {faq.a}
+                </p>
+              </div>
             </article>
           ))}
         </div>
@@ -79,5 +80,5 @@ export function FaqSection() {
         </div>
       </div>
     </section>
-  );
+  )
 }

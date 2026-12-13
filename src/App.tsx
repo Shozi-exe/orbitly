@@ -10,6 +10,7 @@ const WaveGallery = lazy(() => import('./components/WaveGallery').then(m => ({ d
 const FluidSection = lazy(() => import('./components/FluidSection').then(m => ({ default: m.FluidSection })))
 const Contact = lazy(() => import('./components/Contact').then(m => ({ default: m.Contact })))
 const Footer = lazy(() => import('./components/Footer').then(m => ({ default: m.Footer })))
+const FaqSection = lazy(() => import('./components/FaqSection').then(m => ({ default: m.FaqSection })))
 
 gsap.registerPlugin(ScrollTrigger)
 
@@ -52,6 +53,7 @@ export default function App() {
             <WaveGallery />
             <FluidSection />
             <Contact />
+            <FaqSection />
           </Suspense>
         </main>
         <Suspense fallback={null}>
