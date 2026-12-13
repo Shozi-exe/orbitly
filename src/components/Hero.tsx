@@ -116,7 +116,7 @@ export function Hero() {
             </span>
           </h1>
 
-          <p className="hero-ink mt-6 max-w-xl text-base md:text-lg text-[var(--fg-muted)] leading-relaxed">
+          <p className="hero-ink mt-6 max-w-xl text-sm md:text-base text-[var(--fg-muted)] leading-relaxed">
             orbitly is a web development, SEO, and digital marketing studio specializing in visual language, production engineering, and motion design to elevate modern digital products.
           </p>
 

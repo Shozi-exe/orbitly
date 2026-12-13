@@ -1,4 +1,8 @@
+import { useState } from 'react';
+
 export function FaqSection() {
+  const [expandedKey, setExpandedKey] = useState<string | null>(null);
+
   const faqs = [
     {
       q: 'What services does orbitly offer?',
@@ -20,7 +24,7 @@ export function FaqSection() {
       q: 'How can I contact orbitly?',
       a: 'You can reach orbitly at orbitlyofcl@gmail.com or on Instagram at @orbitly.pro. Fill out the contact form on this site to start a project.',
     },
-  ]
+  ];
 
   return (
     <section id="faq" className="cv-auto relative bg-[var(--bg)] py-24 md:py-32 transition-colors duration-300">
@@ -40,9 +44,21 @@ export function FaqSection() {
 
         <div className="grid md:grid-cols-2 gap-x-12 gap-y-10">
           {faqs.map((faq) => (
-            <article key={faq.q}>
-              <h3 className="font-nav font-semibold text-lg text-[var(--fg)] mb-2">{faq.q}</h3>
-              <p className="text-[var(--fg-muted)] leading-relaxed">{faq.a}</p>
+            <article key={faq.q} className="flex flex-col gap-2">
+              <button
+                type="button"
+                onClick={() => setExpandedKey(expandedKey === faq.q ? null : faq.q)}
+                className="flex flex-col items-start w-full"
+              >
+                <h3 className="font-nav font-semibold text-lg text-[var(--fg)]">
+                  {faq.q}
+                </h3>
+                {expandedKey === faq.q && (
+                  <p className="text-[var(--fg-muted)] leading-relaxed">
+                    {faq.a}
+                  </p>
+                )}
+              </button>
             </article>
           ))}
         </div>
@@ -54,14 +70,14 @@ export function FaqSection() {
               <strong className="text-[var(--fg)]">Web Development:</strong> Production React and TypeScript builds with semantic HTML, GPU-composited GSAP motion, and sub-second load times. We ship fast, accessible sites that search engines can fully crawl and index.
             </p>
             <p>
-              <strong className="text-[var(--fg)]">SEO &amp; Digital Marketing:</strong> Technical SEO, Core Web Vitals optimization, and search strategy paired with digital marketing: funnel strategy, paid campaigns, analytics, and CRO to turn traffic into customers.
+              <strong className="text-[var(--fg)]">SEO & Digital Marketing:</strong> Technical SEO, Core Web Vitals optimization, and search strategy paired with digital marketing: funnel strategy, paid campaigns, analytics, and CRO to turn traffic into customers.
             </p>
             <p>
-              <strong className="text-[var(--fg)]">Design &amp; Brand Systems:</strong> Visual language, brand identity, and design systems built for digital products — typography, grid systems, and interactive motion that make brands memorable and consistent across every touchpoint.
+              <strong className="text-[var(--fg)]">Design & Brand Systems:</strong> Visual language, brand identity, and design systems built for digital products — typography, grid systems, and interactive motion that make brands memorable and consistent across every touchpoint.
             </p>
           </div>
         </div>
       </div>
     </section>
-  )
+  );
 }
