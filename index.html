@@ -5,17 +5,19 @@
     <meta name="google-site-verification" content="tOpytoSpsXokzT3m_m1MQ6v6LNvviGQhLUgpa9OQ3Yo" />
     <link rel="icon" type="image/png" href="/orbitly-icon.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="orbitly is an independent design and web engineering studio offering web development, SEO, and digital marketing services for founders who care about craft." />
+    <meta name="description" content="orbitly is an independent design studio offering web development, SEO, and digital marketing services for founders and modern brands." />
     <meta name="keywords" content="web design, brand identity, web engineering, design systems, digital products, react, gsap, ui design" />
     <meta name="author" content="orbitly" />
     <meta name="publisher" content="orbitly" />
     <meta name="robots" content="index, follow" />
+    <link rel="alternate" hreflang="en-US" href="https://orbitlyofcl.vercel.app/" />
+    <link rel="alternate" hreflang="x-default" href="https://orbitlyofcl.vercel.app/" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
 
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
     <meta property="og:title" content="orbitly — Web Development, SEO & Digital Marketing Services" />
-    <meta property="og:description" content="orbitly is an independent design and web engineering studio offering web development, SEO, and digital marketing services for founders who care about craft." />
+    <meta property="og:description" content="orbitly is an independent design studio offering web development, SEO, and digital marketing services for founders and modern brands." />
     <meta property="og:url" content="https://orbitlyofcl.vercel.app" />
     <meta property="og:image" content="https://orbitlyofcl.vercel.app/orbitly-icon.png" />
     <meta property="og:image:width" content="1200" />
@@ -26,7 +28,7 @@
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="orbitly — Web Development, SEO & Digital Marketing Services" />
-    <meta name="twitter:description" content="orbitly is an independent design and web engineering studio offering web development, SEO, and digital marketing services for founders who care about craft." />
+    <meta name="twitter:description" content="orbitly is an independent design studio offering web development, SEO, and digital marketing services for founders and modern brands." />
     <meta name="twitter:image" content="https://orbitlyofcl.vercel.app/orbitly-icon.png" />
 
     <!-- Theme color -->
@@ -39,32 +41,107 @@
     <link
       rel="preload"
       as="style"
+      onload="this.rel='stylesheet'"
       href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@300;400;500;600&family=Syne:wght@600;700&display=swap"
-    />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@300;400;500;600&family=Syne:wght@600;700&display=swap"
-      rel="stylesheet"
     />
 
     <!-- Structured Data (JSON-LD) -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "ProfessionalService",
-        "name": "orbitly",
-        "description": "orbitly is an independent design and web engineering studio offering web development, SEO, and digital marketing services for founders who care about craft.",
-        "url": "https://orbitlyofcl.vercel.app",
-        "email": "orbitlyofcl@gmail.com",
-        "sameAs": [
-          "https://instagram.com/orbitly.pro"
-        ],
-        "knowsAbout": [
-          "Web Design",
-          "Web Engineering",
-          "Design Systems",
-          "React",
-          "TypeScript",
-          "GSAP Motion"
+        "@graph": [
+          {
+            "@type": "Organization",
+            "name": "orbitly",
+            "url": "https://orbitlyofcl.vercel.app",
+            "email": "orbitlyofcl@gmail.com",
+            "sameAs": [
+              "https://instagram.com/orbitly.pro"
+            ],
+            "logo": "https://orbitlyofcl.vercel.app/orbitly-icon.png"
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://orbitlyofcl.vercel.app/#website",
+            "url": "https://orbitlyofcl.vercel.app",
+            "name": "orbitly",
+            "potentialAction": {
+              "@type": "SearchAction",
+              "target": "https://orbitlyofcl.vercel.app/?q={search_term_string}",
+              "query-input": "required name=search_term_string"
+            }
+          },
+          {
+            "@type": "ProfessionalService",
+            "@id": "https://orbitlyofcl.vercel.app/#service",
+            "name": "orbitly",
+            "description": "orbitly is an independent design studio offering web development, SEO, and digital marketing services for founders and modern brands.",
+            "url": "https://orbitlyofcl.vercel.app",
+            "email": "orbitlyofcl@gmail.com",
+            "sameAs": [
+              "https://instagram.com/orbitly.pro"
+            ],
+            "serviceArea": {
+              "@type": "Country",
+              "name": "Worldwide"
+            },
+            "knowsAbout": [
+              "Web Design",
+              "Web Engineering",
+              "SEO",
+              "Digital Marketing",
+              "Design Systems",
+              "React",
+              "TypeScript",
+              "GSAP Motion"
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://orbitlyofcl.vercel.app/#faqpage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "What services does orbitly offer?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "orbitly is a web development, SEO, and digital marketing studio. We build high-performance digital products using React, TypeScript, and GSAP motion design, plus brand identity and design systems for founders who care about craft."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How long does a web development project take?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Most projects move through Discovery, Design, Build, and Launch in about two to three weeks. Timing depends on scope."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Do you provide SEO services?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. orbitly offers technical and organic SEO including semantic HTML, Core Web Vitals optimization, search strategy, and link building so your site ranks and converts."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can orbitly help with digital marketing?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "We support digital marketing through growth and conversion work: funnel strategy, paid campaigns, analytics, and CRO, paired with high-performance web engineering."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How can I contact orbitly?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "You can reach orbitly at orbitlyofcl@gmail.com or on Instagram at @orbitly.pro. Fill out the contact form on this site to start a project."
+                }
+              }
+            ]
+          }
         ]
       }
     </script>

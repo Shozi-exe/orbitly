@@ -1,17 +1,24 @@
-# orbitly - Web Development, SEO & Digital Marketing Services
-
-orbitly is an independent design and web engineering studio.
-We craft high-performance digital products for founders who care about craft.
+> orbitly is an independent design studio offering web development, SEO, and digital marketing services for founders and modern brands. We craft high-performance digital products for founders who care about craft.
 
 ## Services
-- Web Development (React, TypeScript)
-- SEO (Search Engine Optimization)
-- Digital Marketing
-- UI/UX Design & Brand Identity
-- Motion Design (GSAP)
-- Design Systems
+
+- Web Development: React, TypeScript, semantic HTML, performance-first engineering
+- SEO: Technical and organic SEO, Core Web Vitals, semantic structure, search strategy, link building
+- Digital Marketing: Funnel strategy, paid campaigns, analytics, CRO
+- UI/UX Design & Brand Identity: Visual identity, art direction, design systems
+- Graphics Design: Brand identity, art direction, print & digital, design systems
+- Motion Design: GSAP, Lenis smooth scrolling, interactive web experiences
+
+## Process
+
+1. Discovery: Positioning & Architecture (1-3 days)
+2. Design: Visual Language & Motion (1-3 days)
+3. Build: Production Engineering (1-2 weeks)
+4. Launch: Deployment & Handoff (Launch)
 
 ## Contact
-Email: orbitlyofcl@gmail.com
-Instagram: @orbitly.pro
-URL: https://orbitlyofcl.vercel.app
+
+- Email: orbitlyofcl@gmail.com
+- Phone: +92 3334170342
+- Instagram: https://instagram.com/orbitly.pro
+- URL: https://orbitlyofcl.vercel.app
