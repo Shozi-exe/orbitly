@@ -315,10 +315,29 @@ export function Navbar() {
         ref={headerRef}
         className="fixed top-0 inset-x-0 z-50 px-6 md:px-12 pt-3 pb-4 md:pt-4 md:pb-5 pointer-events-none"
       >
+        <div className="relative z-10">
+          <a
+            href="#hero"
+            className="sr-only"
+            style={{
+              position: 'absolute',
+              width: '1px',
+              height: '1px',
+              padding: 0,
+              margin: '-1px',
+              overflow: 'hidden',
+              clip: 'rect(0, 0, 0, 0)',
+              whiteSpace: 'nowrap',
+              border: 0,
+            }}
+          >
+            Skip to main content
+          </a>
+        </div>
         <div className="max-w-7xl mx-auto flex items-center justify-between">
 
           {/* Logo */}
-          <a href="#hero" onClick={(e) => { e.preventDefault(); setOpen(false); window.scrollTo({ top: 0, behavior: 'smooth' }); window.location.reload() }}
+          <a href="#hero" onClick={(e) => { e.preventDefault(); setOpen(false); window.scrollTo(0, 0); window.location.reload() }}
             aria-label="orbitly home"
             className="top-bar-item pointer-events-auto inline-flex items-center gap-2 md:gap-2.5 cursor-pointer">
             <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg"

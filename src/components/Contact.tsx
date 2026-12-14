@@ -378,6 +378,7 @@ export function Contact() {
                       Name
                     </span>
                     <input
+                      id="contact-name"
                       type="text"
                       required
                       value={name}
@@ -392,6 +393,7 @@ export function Contact() {
                       Email
                     </span>
                     <input
+                      id="contact-email"
                       type="email"
                       required
                       value={email}
@@ -408,6 +410,7 @@ export function Contact() {
                       Message
                     </span>
                     <textarea
+                      id="contact-message"
                       rows={3}
                       required
                       value={brief}
