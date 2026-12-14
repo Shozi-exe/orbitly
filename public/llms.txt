@@ -11,10 +11,10 @@
 
 ## Blog
 
-- Blog index: https://orbitlyofcl.tech/blog/
-- How much does a website cost in 2026?: https://orbitlyofcl.tech/blog/how-much-does-a-website-cost.html
-- The complete technical SEO checklist (2026): https://orbitlyofcl.tech/blog/seo-checklist.html
-- React vs WordPress: which is right for your business?: https://orbitlyofcl.tech/blog/web-development-guide.html
+- Blog index: https://www.orbitlyofcl.tech/blog/
+- How much does a website cost in 2026?: https://www.orbitlyofcl.tech/blog/how-much-does-a-website-cost.html
+- The complete technical SEO checklist (2026): https://www.orbitlyofcl.tech/blog/seo-checklist.html
+- React vs WordPress: which is right for your business?: https://www.orbitlyofcl.tech/blog/web-development-guide.html
 
 ## Process
 
@@ -28,4 +28,4 @@
 - Email: orbitlyofcl@gmail.com
 - Phone: +92 3334170342
 - Instagram: https://instagram.com/orbitly.pro
-- URL: https://orbitlyofcl.tech
+- URL: https://www.orbitlyofcl.tech

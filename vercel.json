@@ -1,4 +1,11 @@
 {
+  "redirects": [
+    {
+      "source": "orbitlyofcl.tech/:path*",
+      "destination": "https://www.orbitlyofcl.tech/:path*",
+      "statusCode": 301
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",
