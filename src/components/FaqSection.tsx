@@ -39,7 +39,7 @@ export function FaqSection() {
             Frequently asked <span className="font-serif italic font-normal text-[1.08em] tracking-[-0.015em] text-[#FF6B35]">questions</span>.
           </h2>
           <p className="max-w-2xl text-[var(--fg-muted)] mt-4">
-            orbitly is an independent design studio offering web development, SEO, and digital marketing services for founders and modern brands. Here are direct answers to the questions we hear most.
+            orbitly is an independent design studio offering web development, SEO, and digital marketing services for founders and modern brands. Here are direct answers to the questions we hear most. For deeper breakdowns, read our guides on <a href="/blog/how-much-does-a-website-cost.html" className="text-[#FF6B35] hover:underline">how much a website costs</a>, the <a href="/blog/seo-checklist.html" className="text-[#FF6B35] hover:underline">technical SEO checklist</a>, and <a href="/blog/web-development-guide.html" className="text-[#FF6B35] hover:underline">React vs WordPress</a>.
           </p>
         </div>
 

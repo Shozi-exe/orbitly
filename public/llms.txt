@@ -9,6 +9,13 @@
 - Graphics Design: Brand identity, art direction, print & digital, design systems
 - Motion Design: GSAP, Lenis smooth scrolling, interactive web experiences
 
+## Blog
+
+- Blog index: https://orbitlyofcl.vercel.app/blog/
+- How much does a website cost in 2026?: https://orbitlyofcl.vercel.app/blog/how-much-does-a-website-cost.html
+- The complete technical SEO checklist (2026): https://orbitlyofcl.vercel.app/blog/seo-checklist.html
+- React vs WordPress: which is right for your business?: https://orbitlyofcl.vercel.app/blog/web-development-guide.html
+
 ## Process
 
 1. Discovery: Positioning & Architecture (1-3 days)
