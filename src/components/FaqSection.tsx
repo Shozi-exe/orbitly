@@ -1,6 +1,9 @@
+import { useState } from 'react'
 import { ChevronDown } from 'lucide-react'
 
 export function FaqSection() {
+  const [expandedKey, setExpandedKey] = useState<string | null>(null)
+
   const faqs = [
     {
       q: 'What services does orbitly offer?',
@@ -41,42 +44,37 @@ export function FaqSection() {
         </div>
 
         <div className="grid md:grid-cols-2 gap-x-12 gap-y-10">
-          {faqs.map((faq) => (
-            <article key={faq.q} className="group flex flex-col gap-2">
-              <button
-                type="button"
-                className="flex items-center gap-3 w-full text-left cursor-pointer"
-              >
-                <h3 className="font-nav font-semibold text-lg text-[var(--fg)] flex-1">
-                  {faq.q}
-                </h3>
-                <ChevronDown
-                  aria-hidden="true"
-                  className="w-5 h-5 shrink-0 text-[#FF6B35] transition-transform duration-300 group-hover:-translate-y-0.5"
-                />
-              </button>
-              <div className="overflow-hidden max-h-0 opacity-0 transition-all duration-500 ease-out group-hover:max-h-96 group-hover:opacity-100">
-                <p className="text-[var(--fg-muted)] leading-relaxed pt-1">
-                  {faq.a}
-                </p>
-              </div>
-            </article>
-          ))}
-        </div>
-
-        <div className="mt-16 pt-10 border-t border-[var(--border)]">
-          <h3 className="font-nav font-semibold text-lg text-[var(--fg)] mb-4">Our services in detail</h3>
-          <div className="grid md:grid-cols-3 gap-8 text-sm text-[var(--fg-muted)] leading-relaxed">
-            <p>
-              <strong className="text-[var(--fg)]">Web Development:</strong> Production React and TypeScript builds with semantic HTML, GPU-composited GSAP motion, and sub-second load times. We ship fast, accessible sites that search engines can fully crawl and index.
-            </p>
-            <p>
-              <strong className="text-[var(--fg)]">SEO & Digital Marketing:</strong> Technical SEO, Core Web Vitals optimization, and search strategy paired with digital marketing: funnel strategy, paid campaigns, analytics, and CRO to turn traffic into customers.
-            </p>
-            <p>
-              <strong className="text-[var(--fg)]">Design & Brand Systems:</strong> Visual language, brand identity, and design systems built for digital products — typography, grid systems, and interactive motion that make brands memorable and consistent across every touchpoint.
-            </p>
-          </div>
+          {faqs.map((faq) => {
+            const isExpanded = expandedKey === faq.q
+            return (
+              <article key={faq.q} className="group flex flex-col gap-2">
+                <button
+                  type="button"
+                  onClick={() => setExpandedKey(isExpanded ? null : faq.q)}
+                  className="flex items-center gap-3 w-full text-left cursor-pointer"
+                >
+                  <h3 className="font-nav font-semibold text-lg text-[var(--fg)] flex-1">
+                    {faq.q}
+                  </h3>
+                  <ChevronDown
+                    aria-hidden="true"
+                    className={`w-5 h-5 shrink-0 text-[#FF6B35] transition-transform duration-300 ${
+                      isExpanded ? 'rotate-180' : 'rotate-0'
+                    }`}
+                  />
+                </button>
+                <div
+                  className={`overflow-hidden transition-all duration-300 ease-in-out ${
+                    isExpanded ? 'max-h-96 opacity-100' : 'max-h-0 opacity-0'
+                  }`}
+                >
+                  <p className="text-[var(--fg-muted)] leading-relaxed pt-1">
+                    {faq.a}
+                  </p>
+                </div>
+              </article>
+            )
+          })}
         </div>
       </div>
     </section>
