@@ -318,9 +318,9 @@ export function Navbar() {
         <div className="max-w-7xl mx-auto flex items-center justify-between">
 
           {/* Logo */}
-          <a href="#" onClick={(e) => { e.preventDefault(); setOpen(false) }}
+          <a href="#hero" onClick={(e) => { e.preventDefault(); setOpen(false); window.scrollTo({ top: 0, behavior: 'smooth' }); window.location.reload() }}
             aria-label="orbitly home"
-            className="top-bar-item pointer-events-auto inline-flex items-center gap-2 md:gap-2.5">
+            className="top-bar-item pointer-events-auto inline-flex items-center gap-2 md:gap-2.5 cursor-pointer">
             <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg"
               className="w-8 h-8 min-[400px]:w-9 min-[400px]:h-9 md:w-[42px] md:h-[42px] shrink-0">
               <defs>

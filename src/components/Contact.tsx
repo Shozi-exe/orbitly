@@ -412,6 +412,12 @@ export function Contact() {
                       required
                       value={brief}
                       onChange={(e) => setBrief(e.target.value)}
+                      onKeyDown={(e) => {
+                        if (e.key === 'Enter' && !e.shiftKey) {
+                          e.preventDefault()
+                          e.currentTarget.form?.requestSubmit()
+                        }
+                      }}
                       placeholder="What are we building?"
                       className="w-full bg-transparent text-sm text-[var(--fg)] placeholder:text-[var(--fg-muted)]/45 focus:outline-none resize-none"
                     />
