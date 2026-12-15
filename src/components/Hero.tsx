@@ -100,9 +100,9 @@ export function Hero() {
         <div className="hero-parallax flex flex-col items-start text-left">
           <h1 className="font-display font-medium text-[clamp(3.1rem,6.6vw,6.25rem)] leading-[0.98] tracking-[-0.04em] max-[450px]:leading-[1.02] max-[450px]:tracking-[-0.03em] text-[var(--fg)]">
             <span className="block">
-              <span className="hero-ink inline-block">Digital</span>{' '}
+              <span className="hero-ink inline-block">Expert</span>{' '}
               <span className="hero-ink inline-block font-serif italic font-normal text-[1.08em] tracking-[-0.015em] text-[#FF6B35]">
-                products
+                Development
               </span>
             </span>
             <span className="block">
@@ -111,7 +111,7 @@ export function Hero() {
             </span>
             <span className="block">
               <span className="hero-ink inline-block opacity-90">
-                restraint.
+                SEO Services
               </span>
             </span>
           </h1>
