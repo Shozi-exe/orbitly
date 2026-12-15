@@ -8,30 +8,37 @@
     <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="orbitly is an independent design studio offering web development, SEO, and digital marketing services for founders and modern brands." />
-    <meta name="keywords" content="web design, brand identity, web engineering, design systems, digital products, react, gsap, ui design" />
+    <meta name="description" content="orbitly is a Lahore-based studio offering web development, SEO, and digital marketing in Punjab, Pakistan — and remotely worldwide." />
+    <meta name="keywords" content="web development Lahore, SEO services Lahore, digital marketing Pakistan, web design Punjab, React development Pakistan, SEO company Lahore, near me" />
+    <meta name="geo.region" content="PK-PB" />
+    <meta name="geo.placename" content="Lahore" />
+    <meta name="geo.position" content="31.5497;74.3436" />
+    <meta name="ICBM" content="31.5497, 74.3436" />
+    <meta http-equiv="content-language" content="en-PK, ur-PK" />
     <meta name="author" content="orbitly" />
     <meta name="publisher" content="orbitly" />
     <meta name="robots" content="index, follow" />
-    <link rel="alternate" hreflang="en-US" href="https://www.orbitlyofcl.tech/" />
+    <link rel="alternate" hreflang="en-PK" href="https://www.orbitlyofcl.tech/" />
+    <link rel="alternate" hreflang="ur-PK" href="https://www.orbitlyofcl.tech/" />
     <link rel="alternate" hreflang="x-default" href="https://www.orbitlyofcl.tech/" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
 
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
     <meta property="og:title" content="orbitly — Web Development, SEO & Digital Marketing Services" />
-    <meta property="og:description" content="orbitly is an independent design studio offering web development, SEO, and digital marketing services for founders and modern brands." />
+    <meta property="og:description" content="orbitly is a Lahore-based studio offering web development, SEO, and digital marketing in Punjab, Pakistan — and remotely worldwide." />
+    <meta property="og:locale:alternate" content="ur_PK" />
     <meta property="og:url" content="https://www.orbitlyofcl.tech" />
     <meta property="og:image" content="https://www.orbitlyofcl.tech/orbitly-icon.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:site_name" content="orbitly" />
-    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale" content="en_PK" />
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="orbitly — Web Development, SEO & Digital Marketing Services" />
-    <meta name="twitter:description" content="orbitly is an independent design studio offering web development, SEO, and digital marketing services for founders and modern brands." />
+    <meta name="twitter:description" content="orbitly is a Lahore-based studio offering web development, SEO, and digital marketing in Punjab, Pakistan — and remotely worldwide." />
     <meta name="twitter:image" content="https://www.orbitlyofcl.tech/orbitly-icon.png" />
 
     <!-- Theme color -->
@@ -55,9 +62,32 @@
         "@graph": [
           {
             "@type": "Organization",
+            "@id": "https://www.orbitlyofcl.tech/#org",
             "name": "orbitly",
+            "alternateName": "orbitlyofcl",
             "url": "https://www.orbitlyofcl.tech",
             "email": "orbitlyofcl@gmail.com",
+            "telephone": "+92 3334170342",
+            "description": "orbitly is a Lahore-based independent design studio offering web development, SEO, and digital marketing services in Punjab, Pakistan, in English and Urdu, and remotely worldwide.",
+            "slogan": "Digital products built with restraint.",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Lahore",
+              "addressRegion": "Punjab",
+              "addressCountry": "PK"
+            },
+            "geo": {
+              "@type": "GeoCoordinates",
+              "latitude": 31.5497,
+              "longitude": 74.3436
+            },
+            "areaServed": [
+              { "@type": "City", "name": "Lahore" },
+              { "@type": "State", "name": "Punjab" },
+              { "@type": "Country", "name": "Pakistan" },
+              { "@type": "Place", "name": "Worldwide (remote)" }
+            ],
+            "knowsLanguage": ["en-PK", "ur-PK"],
             "sameAs": [
               "https://instagram.com/orbitly.pro"
             ],
@@ -78,27 +108,35 @@
             "@type": "ProfessionalService",
             "@id": "https://www.orbitlyofcl.tech/#service",
             "name": "orbitly",
-            "description": "orbitly is an independent design studio offering web development, SEO, and digital marketing services for founders and modern brands.",
+            "parentOrganization": { "@id": "https://www.orbitlyofcl.tech/#org" },
+            "description": "orbitly is a Lahore-based studio offering web development, SEO, and digital marketing services in Punjab, Pakistan — and remotely worldwide.",
             "url": "https://www.orbitlyofcl.tech",
             "email": "orbitlyofcl@gmail.com",
             "telephone": "+92 3334170342",
             "image": "https://www.orbitlyofcl.tech/orbitly-icon.png",
             "priceRange": "$$",
-            "address": [
-              {
-                "@type": "PostalAddress",
-                "addressCountry": "PK",
-                "addressLocality": "Remote",
-                "addressRegion": "Worldwide"
-              }
+            "currenciesAccepted": "PKR, USD",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Lahore",
+              "addressRegion": "Punjab",
+              "addressCountry": "PK"
+            },
+            "geo": {
+              "@type": "GeoCoordinates",
+              "latitude": 31.5497,
+              "longitude": 74.3436
+            },
+            "areaServed": [
+              { "@type": "City", "name": "Lahore" },
+              { "@type": "State", "name": "Punjab" },
+              { "@type": "Country", "name": "Pakistan" },
+              { "@type": "Place", "name": "Worldwide (remote)" }
             ],
             "sameAs": [
               "https://instagram.com/orbitly.pro"
             ],
-            "serviceArea": {
-              "@type": "Country",
-              "name": "Worldwide"
-            },
+            "knowsLanguage": ["en-PK", "ur-PK"],
             "knowsAbout": [
               "Web Design",
               "Web Engineering",
@@ -108,7 +146,59 @@
               "React",
               "TypeScript",
               "GSAP Motion"
-            ]
+            ],
+            "hasOfferCatalog": {
+              "@type": "OfferCatalog",
+              "name": "orbitly services",
+              "itemListElement": [
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Web Development in Lahore",
+                    "serviceType": "Web Development",
+                    "description": "React and TypeScript web development for businesses in Lahore and Punjab, Pakistan, delivered remotely worldwide.",
+                    "provider": { "@id": "https://www.orbitlyofcl.tech/#org" },
+                    "areaServed": [
+                      { "@type": "City", "name": "Lahore" },
+                      { "@type": "State", "name": "Punjab" },
+                      { "@type": "Country", "name": "Pakistan" }
+                    ]
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "SEO Services in Lahore",
+                    "serviceType": "SEO Services",
+                    "description": "Technical and organic SEO services for businesses in Lahore, Punjab, and across Pakistan, in English and Urdu.",
+                    "provider": { "@id": "https://www.orbitlyofcl.tech/#org" },
+                    "areaServed": [
+                      { "@type": "City", "name": "Lahore" },
+                      { "@type": "State", "name": "Punjab" },
+                      { "@type": "Country", "name": "Pakistan" }
+                    ]
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Digital Marketing in Pakistan",
+                    "serviceType": "Digital Marketing",
+                    "description": "Digital marketing including funnel strategy, paid campaigns, analytics, and CRO for founders and modern brands in Pakistan and worldwide.",
+                    "provider": { "@id": "https://www.orbitlyofcl.tech/#org" },
+                    "areaServed": [
+                      { "@type": "City", "name": "Lahore" },
+                      { "@type": "State", "name": "Punjab" },
+                      { "@type": "Country", "name": "Pakistan" },
+                      { "@type": "Place", "name": "Worldwide (remote)" }
+                    ]
+                  }
+                }
+              ]
+            }
           },
           {
             "@type": "FAQPage",
@@ -152,6 +242,42 @@
                 "acceptedAnswer": {
                   "@type": "Answer",
                   "text": "You can reach orbitly at orbitlyofcl@gmail.com or on Instagram at @orbitly.pro. Fill out the contact form on this site to start a project."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Do you offer web development services in Lahore?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. orbitly is based in Lahore, Punjab, Pakistan and offers React and TypeScript web development for businesses in Lahore and across Punjab, delivered remotely for clients worldwide.",
+                  "inLanguage": "en-PK"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Is orbitly a web development company near me in Lahore?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. orbitly is a Lahore-based web development, SEO, and digital marketing studio in Punjab, Pakistan, serving clients in Lahore and remotely worldwide. Search 'web development services near me in Lahore' or contact orbitlyofcl@gmail.com.",
+                  "inLanguage": "en-PK"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Which areas of Pakistan does orbitly serve?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "orbitly serves Lahore first, then all of Punjab and Pakistan, and works remotely with clients worldwide. Services are offered in English and Urdu.",
+                  "inLanguage": "en-PK"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "کیا آپ اردو میں ویب ڈویلپمنٹ اور SEO خدمات فراہم کرتے ہیں؟",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "جی ہاں۔ orbitly لاہور، پنجاب، پاکستان سے انگریزی اور اردو دونوں زبانوں میں ویب ڈویلپمنٹ، SEO اور ڈیجیٹل مارکیٹنگ کی خدمات فراہم کرتا ہے، اور دنیا بھر کے کلائنٹس کے ساتھ ریموٹ کام کرتا ہے۔",
+                  "inLanguage": "ur-PK"
                 }
               }
             ]

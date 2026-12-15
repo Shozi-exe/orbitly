@@ -11,7 +11,7 @@ export function ServicesSection() {
             Our services, <span className="font-serif italic font-normal text-[1.08em] tracking-[-0.015em] text-[#FF6B35]">in detail</span>.
           </h2>
           <p className="max-w-2xl text-[var(--fg-muted)] mt-4 leading-relaxed">
-            orbitly is an independent web development, SEO, and digital marketing studio. We ship fast, accessible, search-optimized digital products with React, TypeScript, and GSAP motion — then help them rank and convert.
+            orbitly is a Lahore-based web development, SEO, and digital marketing studio serving businesses across Punjab and Pakistan, in English and Urdu, and remotely worldwide. We ship fast, accessible, search-optimized digital products with React, TypeScript, and GSAP motion — then help them rank and convert.
           </p>
         </div>
 

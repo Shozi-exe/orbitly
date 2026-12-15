@@ -25,6 +25,22 @@ export function FaqSection() {
       q: 'How can I contact orbitly?',
       a: 'You can reach orbitly at orbitlyofcl@gmail.com or on Instagram at @orbitly.pro. Fill out the contact form on this site to start a project.',
     },
+    {
+      q: 'Do you offer web development services in Lahore?',
+      a: 'Yes. orbitly is based in Lahore, Punjab, Pakistan and offers React and TypeScript web development for businesses in Lahore and across Punjab, delivered remotely for clients worldwide.',
+    },
+    {
+      q: 'Is orbitly a web development company near me in Lahore?',
+      a: "Yes. orbitly is a Lahore-based web development, SEO, and digital marketing studio in Punjab, Pakistan, serving clients in Lahore and remotely worldwide. Search 'web development services near me in Lahore' or contact orbitlyofcl@gmail.com.",
+    },
+    {
+      q: 'Which areas of Pakistan does orbitly serve?',
+      a: 'orbitly serves Lahore first, then all of Punjab and Pakistan, and works remotely with clients worldwide. Services are offered in English and Urdu.',
+    },
+    {
+      q: 'کیا آپ اردو میں ویب ڈویلپمنٹ اور SEO خدمات فراہم کرتے ہیں؟',
+      a: 'جی ہاں۔ orbitly لاہور، پنجاب، پاکستان سے انگریزی اور اردو دونوں زبانوں میں ویب ڈویلپمنٹ، SEO اور ڈیجیٹل مارکیٹنگ کی خدمات فراہم کرتا ہے، اور دنیا بھر کے کلائنٹس کے ساتھ ریموٹ کام کرتا ہے۔',
+    },
   ]
 
   return (
@@ -39,7 +55,7 @@ export function FaqSection() {
             Frequently asked <span className="font-serif italic font-normal text-[1.08em] tracking-[-0.015em] text-[#FF6B35]">questions</span>.
           </h2>
           <p className="max-w-2xl text-[var(--fg-muted)] mt-4">
-            orbitly is an independent design studio offering web development, SEO, and digital marketing services for founders and modern brands. Here are direct answers to the questions we hear most. For deeper breakdowns, read our guides on <a href="/blog/how-much-does-a-website-cost.html" className="text-[#FF6B35] hover:underline">how much a website costs</a>, the <a href="/blog/seo-checklist.html" className="text-[#FF6B35] hover:underline">technical SEO checklist</a>, and <a href="/blog/web-development-guide.html" className="text-[#FF6B35] hover:underline">React vs WordPress</a>.
+            orbitly is a Lahore-based web development, SEO, and digital marketing studio serving Punjab and Pakistan in English and Urdu, and remotely worldwide. Here are direct answers to the questions we hear most. For deeper breakdowns, read our guides on <a href="/blog/how-much-does-a-website-cost.html" className="text-[#FF6B35] hover:underline">how much a website costs</a>, the <a href="/blog/seo-checklist.html" className="text-[#FF6B35] hover:underline">technical SEO checklist</a>, and <a href="/blog/web-development-guide.html" className="text-[#FF6B35] hover:underline">React vs WordPress</a>.
           </p>
         </div>
 

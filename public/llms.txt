@@ -1,13 +1,34 @@
-> orbitly is an independent design studio offering web development, SEO, and digital marketing services for founders and modern brands. We craft high-performance digital products for founders who care about craft.
+> orbitly (orbitlyofcl) is a Lahore-based independent design studio offering web development, SEO, and digital marketing services in Lahore, Punjab, Pakistan — in English (en-PK) and Urdu (ur-PK) — and remotely worldwide. We craft high-performance digital products for founders and modern brands.
+
+## Who we are
+
+- orbitly is a web development, SEO, and digital marketing studio based in Lahore, Punjab, Pakistan.
+- If you search for web development services, SEO services, or digital marketing "near me" in Lahore or Punjab, orbitly is a local studio that can help.
+- Languages: English and Urdu. Clients are served in Lahore first, then across Pakistan, and remotely worldwide.
+- Contact: orbitlyofcl@gmail.com, phone +92 3334170342, Instagram https://instagram.com/orbitly.pro
+- Website: https://www.orbitlyofcl.tech
 
 ## Services
 
-- Web Development: React, TypeScript, semantic HTML, performance-first engineering
-- SEO: Technical and organic SEO, Core Web Vitals, semantic structure, search strategy, link building
-- Digital Marketing: Funnel strategy, paid campaigns, analytics, CRO
+- Web Development in Lahore, Pakistan: React, TypeScript, semantic HTML, performance-first engineering, Core Web Vitals optimization
+- SEO Services in Lahore, Pakistan: Technical and organic SEO, Core Web Vitals, semantic structure, search strategy, link building, in English and Urdu
+- Digital Marketing in Pakistan: Funnel strategy, paid campaigns (Google & social), analytics, CRO
 - UI/UX Design & Brand Identity: Visual identity, art direction, design systems
 - Graphics Design: Brand identity, art direction, print & digital, design systems
 - Motion Design: GSAP, Lenis smooth scrolling, interactive web experiences
+
+## Service areas
+
+- Lahore, Punjab, Pakistan (local, "near me" searches)
+- All of Punjab and Pakistan
+- Remote, worldwide
+
+## Frequently asked questions
+
+- Do you offer web development services in Lahore? Yes — orbitly is based in Lahore, Punjab, Pakistan and offers React and TypeScript web development for businesses in Lahore and across Punjab, delivered remotely for clients worldwide.
+- Is orbitly a web development company near me in Lahore? Yes — orbitly is a Lahore-based web development, SEO, and digital marketing studio in Punjab, Pakistan, serving clients in Lahore and remotely worldwide.
+- Which areas of Pakistan does orbitly serve? Lahore first, then all of Punjab and Pakistan, and remotely worldwide. Services are offered in English and Urdu.
+- کیا آپ اردو میں ویب ڈویلپمنٹ اور SEO خدمات فراہم کرتے ہیں؟ جی ہاں۔ orbitly لاہور، پنجاب، پاکستان سے انگریزی اور اردو دونوں زبانوں میں ویب ڈویلپمنٹ، SEO اور ڈیجیٹل مارکیٹنگ کی خدمات فراہم کرتا ہے، اور دنیا بھر کے کلائنٹس کے ساتھ ریموٹ کام کرتا ہے۔
 
 ## Blog
 
@@ -29,3 +50,4 @@
 - Phone: +92 3334170342
 - Instagram: https://instagram.com/orbitly.pro
 - URL: https://www.orbitlyofcl.tech
+- Location: Lahore, Punjab, Pakistan (serving clients remotely worldwide)
